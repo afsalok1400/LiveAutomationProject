@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-02T23:25:17 IST" name="Default suite" finished-at="2026-05-02T23:25:22 IST" duration-ms="5516">
+  <suite started-at="2026-05-02T23:39:09 IST" name="Default suite" finished-at="2026-05-02T23:39:14 IST" duration-ms="5371">
     <groups>
     </groups>
-    <test started-at="2026-05-02T23:25:17 IST" name="Default test" finished-at="2026-05-02T23:25:22 IST" duration-ms="5516">
-      <class name="tutorialninja.register.TC_RF_008">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_008@2b71e916]" started-at="2026-05-02T23:25:17 IST" name="setUp" finished-at="2026-05-02T23:25:20 IST" duration-ms="2939" status="PASS">
+    <test started-at="2026-05-02T23:39:09 IST" name="Default test" finished-at="2026-05-02T23:39:14 IST" duration-ms="5371">
+      <class name="tutorialninja.register.TC_RF_009">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_009@47eaca72]" started-at="2026-05-02T23:39:09 IST" name="setUp" finished-at="2026-05-02T23:39:11 IST" duration-ms="1758" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyRegisterDiffrentPswrd()[pri:0, instance:tutorialninja.register.TC_RF_008@2b71e916]" started-at="2026-05-02T23:25:20 IST" name="verifyRegisterDiffrentPswrd" finished-at="2026-05-02T23:25:22 IST" duration-ms="2253" status="PASS">
+        <test-method signature="verifyRegAlreadyExistingEmail()[pri:0, instance:tutorialninja.register.TC_RF_009@47eaca72]" started-at="2026-05-02T23:39:11 IST" name="verifyRegAlreadyExistingEmail" finished-at="2026-05-02T23:39:14 IST" duration-ms="3323" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyRegisterDiffrentPswrd -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_008@2b71e916]" started-at="2026-05-02T23:25:22 IST" name="tearDown" finished-at="2026-05-02T23:25:22 IST" duration-ms="278" status="PASS">
+        </test-method> <!-- verifyRegAlreadyExistingEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_009@47eaca72]" started-at="2026-05-02T23:39:14 IST" name="tearDown" finished-at="2026-05-02T23:39:14 IST" duration-ms="245" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tutorialninja.register.TC_RF_008 -->
+      </class> <!-- tutorialninja.register.TC_RF_009 -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

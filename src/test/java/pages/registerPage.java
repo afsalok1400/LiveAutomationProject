@@ -25,6 +25,8 @@ public class registerPage {
 	By privacyPolicyCheckBox=By.xpath("//input[@name=\"agree\"]");
 	By accountCreationBtn=By.xpath("//input[@value=\"Continue\"]");
 	By availableTextRegPage=By.xpath("//div[@id=\"content\"]");
+	By headerErrorMsg=By.xpath("//div[@class=\"alert alert-danger alert-dismissible\"]");
+	
 	public void regisatrationPageEntering() {
 		driver.findElement(myAccountBtn).click();
 		driver.findElement(registerBtn).click();
@@ -55,6 +57,9 @@ public class registerPage {
 	}
 	public String availableText() {
 		return driver.findElement(availableTextRegPage).getText();
+	}
+	public String headerErrorMsg() {
+		return driver.findElement(headerErrorMsg).getText();
 	}
 
 }
