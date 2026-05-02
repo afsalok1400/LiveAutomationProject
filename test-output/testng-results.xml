@@ -2,16 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-02T16:15:19 IST" name="Default suite" finished-at="2026-05-02T16:15:24 IST" duration-ms="5869">
+  <suite started-at="2026-05-02T23:25:17 IST" name="Default suite" finished-at="2026-05-02T23:25:22 IST" duration-ms="5516">
     <groups>
     </groups>
-    <test started-at="2026-05-02T16:15:19 IST" name="Default test" finished-at="2026-05-02T16:15:24 IST" duration-ms="5869">
-      <class name="tutorialninja.register.TC_RF_006">
-        <test-method signature="verifyRegisterNewLetterYes()[pri:0, instance:tutorialninja.register.TC_RF_006@5e0e82ae]" started-at="2026-05-02T16:15:19 IST" name="verifyRegisterNewLetterYes" finished-at="2026-05-02T16:15:24 IST" duration-ms="5828" status="PASS">
+    <test started-at="2026-05-02T23:25:17 IST" name="Default test" finished-at="2026-05-02T23:25:22 IST" duration-ms="5516">
+      <class name="tutorialninja.register.TC_RF_008">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_008@2b71e916]" started-at="2026-05-02T23:25:17 IST" name="setUp" finished-at="2026-05-02T23:25:20 IST" duration-ms="2939" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyRegisterNewLetterYes -->
-      </class> <!-- tutorialninja.register.TC_RF_006 -->
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyRegisterDiffrentPswrd()[pri:0, instance:tutorialninja.register.TC_RF_008@2b71e916]" started-at="2026-05-02T23:25:20 IST" name="verifyRegisterDiffrentPswrd" finished-at="2026-05-02T23:25:22 IST" duration-ms="2253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterDiffrentPswrd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_008@2b71e916]" started-at="2026-05-02T23:25:22 IST" name="tearDown" finished-at="2026-05-02T23:25:22 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tutorialninja.register.TC_RF_008 -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

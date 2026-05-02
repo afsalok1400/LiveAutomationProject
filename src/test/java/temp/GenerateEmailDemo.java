@@ -4,7 +4,7 @@ import java.util.Date;
 
 public class GenerateEmailDemo {
 
-	public static void main(String[] args) {
+	public String genEmail() {
 		// TODO Auto-generated method stub
 		
 		Date date=new Date();
@@ -14,7 +14,7 @@ public class GenerateEmailDemo {
 		String dateWithoutColumn=dateWithoutSpace.replaceAll(":", "");
 		String Email=dateWithoutColumn+"@gmail.com";
 		
-		System.out.println(Email);
+		return Email;
 
 	}
 
