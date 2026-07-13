@@ -54,6 +54,8 @@ public class TC_RF_006 {
 		
 		Assert.assertTrue(driver.findElement(newsLetterRadioNo).isSelected());
 		
+		driver.quit();
+		
 		
 	}
 	

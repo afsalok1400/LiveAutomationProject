@@ -1,25 +1,167 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="7" passed="6" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-02T23:39:09 IST" name="Default suite" finished-at="2026-05-02T23:39:14 IST" duration-ms="5371">
+  <suite started-at="2026-06-04T16:56:55 IST" name="Default suite" finished-at="2026-06-04T16:57:19 IST" duration-ms="23430">
     <groups>
     </groups>
-    <test started-at="2026-05-02T23:39:09 IST" name="Default test" finished-at="2026-05-02T23:39:14 IST" duration-ms="5371">
-      <class name="tutorialninja.register.TC_RF_009">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_009@47eaca72]" started-at="2026-05-02T23:39:09 IST" name="setUp" finished-at="2026-05-02T23:39:11 IST" duration-ms="1758" status="PASS">
+    <test started-at="2026-06-04T16:56:55 IST" name="Default test" finished-at="2026-06-04T16:57:19 IST" duration-ms="23430">
+      <class name="tutorialninja.register.TC_RF_014">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:56:56 IST" name="setUp" finished-at="2026-06-04T16:57:01 IST" duration-ms="5788" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyRegAlreadyExistingEmail()[pri:0, instance:tutorialninja.register.TC_RF_009@47eaca72]" started-at="2026-05-02T23:39:11 IST" name="verifyRegAlreadyExistingEmail" finished-at="2026-05-02T23:39:14 IST" duration-ms="3323" status="PASS">
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:01 IST" name="setUpMethod" finished-at="2026-06-04T16:57:02 IST" duration-ms="639" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyRegAlreadyExistingEmail -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_009@47eaca72]" started-at="2026-05-02T23:39:14 IST" name="tearDown" finished-at="2026-05-02T23:39:14 IST" duration-ms="245" status="PASS">
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_Secondname()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:02 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_Secondname" finished-at="2026-06-04T16:57:02 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_Secondname -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:02 IST" name="tearDown" finished-at="2026-06-04T16:57:02 IST" duration-ms="249" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- tutorialninja.register.TC_RF_009 -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:02 IST" name="setUp" finished-at="2026-06-04T16:57:03 IST" duration-ms="1129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:03 IST" name="setUpMethod" finished-at="2026-06-04T16:57:05 IST" duration-ms="1362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_confrimpswrd()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:05 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_confrimpswrd" finished-at="2026-06-04T16:57:05 IST" duration-ms="89" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_confrimpswrd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:05 IST" name="tearDown" finished-at="2026-06-04T16:57:05 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:05 IST" name="setUp" finished-at="2026-06-04T16:57:07 IST" duration-ms="1893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:07 IST" name="setUpMethod" finished-at="2026-06-04T16:57:08 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_email()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:08 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_email" finished-at="2026-06-04T16:57:08 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_email -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:08 IST" name="tearDown" finished-at="2026-06-04T16:57:08 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:08 IST" name="setUp" finished-at="2026-06-04T16:57:10 IST" duration-ms="1952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:10 IST" name="setUpMethod" finished-at="2026-06-04T16:57:10 IST" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_first_Name()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:10 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_first_Name" finished-at="2026-06-04T16:57:10 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_first_Name -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:10 IST" name="tearDown" finished-at="2026-06-04T16:57:11 IST" duration-ms="231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:11 IST" name="setUp" finished-at="2026-06-04T16:57:12 IST" duration-ms="1846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:12 IST" name="setUpMethod" finished-at="2026-06-04T16:57:13 IST" duration-ms="610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_phone()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:13 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_phone" finished-at="2026-06-04T16:57:13 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_phone -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:13 IST" name="tearDown" finished-at="2026-06-04T16:57:13 IST" duration-ms="197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:13 IST" name="setUp" finished-at="2026-06-04T16:57:15 IST" duration-ms="1922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:15 IST" name="setUpMethod" finished-at="2026-06-04T16:57:16 IST" duration-ms="507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_privacy_policy()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:16 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_privacy_policy" finished-at="2026-06-04T16:57:16 IST" duration-ms="66" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [*] but found [none]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [*] but found [none]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at tutorialninja.register.TC_RF_014.Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_privacy_policy(TC_RF_014.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_privacy_policy -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:16 IST" name="tearDown" finished-at="2026-06-04T16:57:16 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:16 IST" name="setUp" finished-at="2026-06-04T16:57:17 IST" duration-ms="1166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUpMethod()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:17 IST" name="setUpMethod" finished-at="2026-06-04T16:57:19 IST" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpMethod -->
+        <test-method signature="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_pswrd()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:19 IST" name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_pswrd" finished-at="2026-06-04T16:57:19 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_pswrd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tutorialninja.register.TC_RF_014@76505305]" started-at="2026-06-04T16:57:19 IST" name="tearDown" finished-at="2026-06-04T16:57:19 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tutorialninja.register.TC_RF_014 -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

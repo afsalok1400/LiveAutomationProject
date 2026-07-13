@@ -3,13 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tutorialninja.register.TC_RF_009">
+      <class name="tutorialninja.register.TC_RF_014">
         <methods>
+          <include name="setUpMethod"/>
           <include name="tearDown"/>
-          <include name="verifyRegAlreadyExistingEmail"/>
           <include name="setUp"/>
+          <include name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_privacy_policy"/>
         </methods>
-      </class> <!-- tutorialninja.register.TC_RF_009 -->
+      </class> <!-- tutorialninja.register.TC_RF_014 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

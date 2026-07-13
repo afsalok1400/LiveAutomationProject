@@ -10,6 +10,8 @@ public class TC_RF_002 {
 
 	public static void main(String[] args) {
 		
+		//since we don't have any real time Email system available for this we used amazon website
+		
 		WebDriver driver=new ChromeDriver();
 		
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
@@ -23,6 +25,8 @@ public class TC_RF_002 {
 		driver.findElement(By.id("continue")).click();
 		
 		String appPassCode="adlr ddhs ogjm bwzg";
+		
+		driver.quit();
 
 	}
 

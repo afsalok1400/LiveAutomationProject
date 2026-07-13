@@ -49,6 +49,8 @@ public class TC_RF_004 {
 		Assert.assertTrue(personalDetailsWarningMessageString.contains(actualPasswordNameErrorMessage));
 		
 		System.out.println(personalDetailsWarningMessageString);
+		
+		driver.quit();
 
 	}
 

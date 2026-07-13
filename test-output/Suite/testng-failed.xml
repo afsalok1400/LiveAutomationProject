@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="tutorialninja.register.TC_RF_011">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="Verify_Registering_an_Account_by_providing_an_invalid_phone_number" invocation-numbers="0 1"/>
+        </methods>
+      </class> <!-- tutorialninja.register.TC_RF_011 -->
+      <class name="tutorialninja.register.TC_RF_014">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="Verify_mandatory_fields_in_Register_Account_page_are_marked_with_red_color_symbol_of_privacy_policy"/>
+        </methods>
+      </class> <!-- tutorialninja.register.TC_RF_014 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

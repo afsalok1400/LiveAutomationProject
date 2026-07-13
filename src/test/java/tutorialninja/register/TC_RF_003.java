@@ -59,6 +59,8 @@ public class TC_RF_003 {
 		
 		
 		Assert.assertEquals(expectedAccountMessage,actualAccountMessage );
+		
+		driver.quit();
 
 	}
 	
